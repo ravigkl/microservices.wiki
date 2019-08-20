@@ -17,3 +17,5 @@ Run docker image by using docker-compose:
 * docker attach – Attaches to a running container
 * docker commit – Creates a new image from a container’s changes
 # Check out the complete list of commands in the Docker documentation - `https://docs.docker.com/engine/reference/commandline/docker/`
+
+Remove container - docker container rm -f -v myapp_web_1 myapp_db_1 ...
